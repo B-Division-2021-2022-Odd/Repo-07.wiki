@@ -2,4 +2,7 @@
 ## TEAM NO. :07
 |SI .no |Project/idea | Functions /Working |Components| Mechanism/Principle| Link/cite| Team member roll num & name| Contact No.|
 |-------|-------------|--------------------|----------|--------------------|----------|----------------------------|------------|
+|1|Cyclone dirt separator| works like a centrifuge with a continuous feed of dirty air creating a spiral vortex. The dust particles settles down and clean air is let out|Upper cylindrical vessel and lower conical vessel,motor|Centrifugal Force|insrtuctables.com|Roll no:-233 PRATIK P JAKANUR|9945499575|
+|2|Vibratory sand seperator|works by vibrating the sieve net so that the smaller particles settle down due to gravity and larger particles remain on the net.|Motor,Pulley,Bearing,Sieve net,Frame|Rotatory motion|youtube.com|Roll no:-233 PRATIK P JAKANUR|9945499575|
+
 
