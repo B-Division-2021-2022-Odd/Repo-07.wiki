@@ -7,5 +7,5 @@
 |3|Automatic drainage waste cleaner | Works based on movement of conveyor | Chains, bearings, motor, shaft, metal/plastic sheets, plastic net , wheels |Rotary motion |youtube.com |Roll no. 209 MUTHU RAJ R|7259254310|
 |4|Electromagnetic Dry Separator|Black Sand or any other impure mixture containing magnetic impurities is added to the Funnel, the rotating magnet revolves to separate the magnetic impurities to a separate tract leaving behind the non magnetic residue|Funnel, Power Source, Motor, Rotating cylindrical magnet, Switch, Two plastic tracts|Electromagnetism|Youtube|Roll no.:- 227 Aniruddh P Gudi| 8296407997|
 |5|Multipurpose sieving machine| when there is vibration in the machine ,according to net size the larger particles remains on the net and smaller particles will fall down due to gravitational force | Frame, Different pattern of sieve nets, Bearings, Pulley, Belt, Motor, Regulator| Rotatory motion | Youtube| Roll No:- 226 , Rohit N K| 8073014537|   
-
+|6| Beach sand cleaner| It takes the sand and seperates the dirt and dispense the cleaned sand| Motor, belt, metal sheets and bearings |Rotatory motion and Oscillatory motion|Roll no. 209 MUTHU RAJ R| 7259254310|
 
