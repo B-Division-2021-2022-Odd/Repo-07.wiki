@@ -26,3 +26,4 @@ TEAM NO. - 007
 |SI.NO| PROJECT/IDEA |FUNCTIONS/WORKING| COMPONENTS | MECHANISM/PRINCIPLE | LINK/CITE | NAME AND ROLL NO. |
 |-----|--------------|-----------------|------------|---------------------|-----------|-------------------|
 |01|BEACH SAND CLEANER| collects the sand by itself and removes all the dirt and dispense the the cleaned sand | Belt, motor ,metal/plastic sheets , shafts ,bearings ,wheels| Rotatory motion and Oscillatory motion| https://www.youtube.com/watch?v=p0PyDoFXqUU&t=0s| MUTHU RAJ R Roll no.209|
+|02| ELECTROMAGNETIC DRY SEPARATOR| Black sand or any other mixture containing magnetic impurities is poured into the funnel, which feeds the mixture into the tract. A spinning cylindrical magnet separates the magnetic impurities from the non magnetic material| Funnel, Tracts, cylindrical magnet, motor| Electromagnetism |https://youtu.be/CXzaQQ_7G2c | Aniruddh Gudi Roll no. 227 |
