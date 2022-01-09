@@ -13,8 +13,16 @@ TEAM NO. - 007
 
 
 
+
+
+
+
+
+
+
 ### 2. PERTINENT INFORMATION
    DIRT SEPARATOR
 
 |SI.NO| PROJECT/IDEA |FUNCTIONS/WORKING| COMPONENTS | MECHANISM/PRINCIPLE | LINK/CITE | NAME AND ROLL NO. |
 |-----|--------------|-----------------|------------|---------------------|-----------|-------------------|
+|01|BEACH SAND CLEANER| collects the sand by itself and removes all the dirt and dispense the the cleaned sand | Belt, motor ,metal/plastic sheets , shafts ,bearings ,wheels| Rotatory motion and Oscillatory motion| 
