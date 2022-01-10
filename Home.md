@@ -30,3 +30,8 @@ TEAM NO. - 007
 |03|Multipurpose Sieving Machine| When machine starts to vibrate according to the net size the larger particles remains on top and smaller particles fall down due to the gravitational force| Frame, Motor, Different pattern of nets, Bearing, Pulley, Belt,  Regulator| Rotatory motion|   https://www.youtube.com/watch?v=LRyVcCxa5BU| Rohit.N.K Roll No. 226|
 |04| Sand Sieving Machine| When machine starts to rotate the sand particles fall down and waste particles collects in a tray| Motor, gear box , belt, pulley , shaft, tray, large mesh , frame| Rotatory Motion| https://www.youtube.com/watch?v=oZ8_IpSvS5Y| Venkatesh.A Roll No. 210| 
 |05|Seed and husk separator|works by treashing the seed ,then allowed to freefall and the husk is blown away by air|Frame, funnel, roller, motor, fan, belt|Axial flow movement of material, Rotatory motion|https://youtu.be/pUD22sU8oYU|PRATIK P JAKANUR Roll no.233|
+
+
+
+
+##  3.PROBLEM DEFINITION
