@@ -1,5 +1,5 @@
  # 1. Problem Definition
-A beach cleaning robot which can aid in keeping beach environments by clean by picking up all sorts of dry waste such as plastics, bottles, rags, paper cups, cans, tins, etc. A portable device which can move around and clean the beach.
+
 
 
 ## 2. Questions and Answers
