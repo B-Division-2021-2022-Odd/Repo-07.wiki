@@ -38,19 +38,19 @@
 
 |Sl no.| Constraints |
 |------|-------------|
-|1| The Robot should work for at least 3 hours |
-|2| The robot should be usable by one user |
-|3| The robot should be built under the budget of Rs3000|
-|4| The size of the robot must be 2 cubic feet |
-|5| The robot should be able to separate 250 grams o trash|
+|1| The machine should work for at least 3 hours |
+|2| The machine should be usable by one user |
+|3| The machine should be built under the budget of Rs3000|
+|4| The size of the machine must be 2 cubic feet |
+|5| The machine should be able to separate 250 grams o trash|
 
 ### 2.3 Establishing Functions 
 
 |Sl no.| Function |
 |------|----------|
-|1| The robot should be able to separate garbage from sand |
-|2| The robot should be able to move around on sand |
-|3| The robot should be able to collect the trash in a trash bag |
-|4| The robot should accept user input |
-|5| The robot be able to open and close the lid |
-|6| The robot should alert when the trash bag/pouch is full |
+|1| The machine should be able to separate garbage from sand |
+|2| The machine should be able to move around on sand |
+|3| The machine should be able to collect the trash in a trash bag |
+|4| The machine should accept user input |
+|5| The machine be able to open and close the lid |
+|6| The machine should alert when the trash bag/pouch is full |
